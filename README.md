@@ -27,12 +27,12 @@ go mod tidy
 
 **Windows:**
 ```cmd
-go build -ldflags="-s -w -X main.version=v1.0.0" -o gcs.exe .
+go build -ldflags="-s -w -X main.version=v2.0.0" -o gcs.exe .
 ```
 
 **macOS / Linux:**
 ```bash
-go build -ldflags="-s -w -X main.version=v1.0.0" -o gcs .
+go build -ldflags="-s -w -X main.version=v2.0.0" -o gcs .
 ```
 
 Move the resulting `gcs` / `gcs.exe` binary into a directory in your system `PATH`.
@@ -200,7 +200,7 @@ By default, `gcs` checks for `~/.ssh/gcs_credentials.json`. If it does not exist
 You can inject custom default OAuth credentials at build time:
 
 ```bash
-go build -ldflags="-s -w -X main.version=v1.0.0 -X main.defaultClientID=<id> -X main.defaultClientSecret=<secret>" -o gcs .
+go build -ldflags="-s -w -X main.version=v2.0.0 -X main.defaultClientID=<id> -X main.defaultClientSecret=<secret>" -o gcs .
 ```
 
 ## License
