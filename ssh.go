@@ -12,7 +12,6 @@ import (
 	"os/exec"
 	"os/signal"
 	"path/filepath"
-	"runtime"
 	"strings"
 )
 
@@ -51,9 +50,9 @@ func runDirectSSH(ctx context.Context, proxyURL *url.URL, extraArgs []string) er
 	}
 
 	nullDevice := "/dev/null"
-	if runtime.GOOS == "windows" {
-		nullDevice = "NUL"
-	}
+	// if runtime.GOOS == "windows" {
+	// 	nullDevice = "NUL"
+	// }
 
 	sshFlags, remoteCmd := splitSSHArgs(extraArgs)
 
